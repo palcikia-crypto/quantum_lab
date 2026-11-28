@@ -1,4 +1,3 @@
-[13:18:40] live: bank=1000.15 юниверс=12 монет
 [13:24:55]   OPEN WLFIUSDT LONG [funding_squeeze] @ 0.0197 (funding=-0.0354% z=-1.79) TP=0.50% SL=0.35% tmo=240m
 [13:24:56]   OPEN PEPEUSDT LONG [funding_squeeze] @ 0.0000 (funding=-0.0322% z=-1.52) TP=0.50% SL=0.35% tmo=240m
 🟢 Воркер стартовал: core/okx_bot_v5.py
@@ -149,3 +148,4 @@
 [19:28:11] live: bank=998.52 юниверс=12 монет
 [19:30:14]   V CLOSED TRUMPUSDT SHORT mr_z: 0.7627 -> 0.7581 +0.12$ [TP]
 [19:30:17]   OPEN PEPEUSDT LONG [funding_squeeze] @ 0.0000 (funding=-0.0480% z=-1.30) TP=0.50% SL=0.35% tmo=240m
+[19:31:19]   QUARANTINE ETHUSDT|mr_z — сигнал пропущен
