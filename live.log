@@ -1,4 +1,3 @@
-[09:51:44]   OPEN HYPEUSDT LONG [mr_z] @ 63.2550 (z=-2.89 obi=0.18) TP=0.35% SL=0.25% tmo=30m
 [09:51:44] live: bank=999.83 юниверс=12 монет
 [09:52:45]   V CLOSED WLFIUSDT LONG funding_squeeze: 0.0199 -> 0.0201 +0.24$ [TP]
 [09:53:49]   QUARANTINE ETHUSDT|mr_z — сигнал пропущен
@@ -149,3 +148,4 @@
 [17:14:54] live: bank=999.40 юниверс=12 монет
 [17:23:13]   QUARANTINE ETHUSDT|mr_z — сигнал пропущен
 [17:24:15]   AI-core off BTCUSDT mr_z (серия минусов)
+[17:24:15]   QUARANTINE ETHUSDT|mr_z — сигнал пропущен
