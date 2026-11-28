@@ -1,4 +1,3 @@
-[13:24:56]   OPEN PEPEUSDT LONG [funding_squeeze] @ 0.0000 (funding=-0.0322% z=-1.52) TP=0.50% SL=0.35% tmo=240m
 🟢 Воркер стартовал: core/okx_bot_v5.py
 🟢 Запускаю сборщик рыночных данных OKX
 🟢 Сборщик: [13:26:42]   ✅ XNVDAUSDT: OBI=-0.463 bid=147.42 ask=147.43
@@ -149,3 +148,4 @@
 [19:30:17]   OPEN PEPEUSDT LONG [funding_squeeze] @ 0.0000 (funding=-0.0480% z=-1.30) TP=0.50% SL=0.35% tmo=240m
 [19:31:19]   QUARANTINE ETHUSDT|mr_z — сигнал пропущен
 [19:33:25]   OPEN RLUSDUSDT SHORT [mr_z] @ 1.0007 (z=3.00 obi=-0.42) TP=0.35% SL=0.25% tmo=30m
+[19:38:38] live: bank=998.64 юниверс=12 монет
