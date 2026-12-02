@@ -1,4 +1,3 @@
-[07:27:58]   OPEN WLFIUSDT LONG [funding_squeeze] @ 0.0143 (funding=-0.0620% z=-1.56) TP=0.50% SL=0.35% tmo=240m
 [07:28:59]   V CLOSED WLFIUSDT LONG funding_squeeze: 0.0143 -> 0.0144 +0.13$ [TP]
 [07:33:07]   QUARANTINE TRUMPUSDT|funding_squeeze — сигнал пропущен
 [07:35:11] live: bank=997.63 юниверс=12 монет
@@ -149,3 +148,4 @@
 [10:10:09] 🛡 [10:10:09] защита от массового карантина: XRPUSDT возвращён в скан
 [10:10:09]   AI-core off TRUMPUSDT mr_z (серия минусов)
 [10:10:10]   OPEN WLFIUSDT LONG [funding_squeeze] @ 0.0139 (funding=-0.0776% z=-1.71) TP=0.50% SL=0.35% tmo=240m
+[10:10:10] live: bank=997.78 юниверс=12 монет
