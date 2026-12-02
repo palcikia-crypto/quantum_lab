@@ -1,4 +1,3 @@
-[13:08:49] 🛡 [13:08:49] защита от массового карантина: SOLUSDT возвращён в скан
 [13:08:50]   QUARANTINE TRUMPUSDT|funding_squeeze — сигнал пропущен
 [13:09:51] 🛡 [13:09:51] защита от массового карантина: NEARUSDT возвращён в скан
 [13:09:52]   QUARANTINE TRUMPUSDT|funding_squeeze — сигнал пропущен
@@ -149,3 +148,4 @@
 [14:50:59]   OPEN HYPEUSDT LONG [donchian_atr] @ 67.2070 (break>67.091000 ATR x1.32 obi=0.69) TP=0.80% SL=0.40% tmo=120m
 [14:52:01]   X CLOSED BTCUSDT SHORT donchian_atr: 59553.7000 -> 59800.0000 -0.08$ [SL]
 [14:52:01] 🛡 [14:52:01] защита от массового карантина: XNVDAUSDT возвращён в скан
+[14:53:04]   V CLOSED XSOXLUSDT LONG donchian_atr: 43.8100 -> 44.2800 +0.21$ [TP]
