@@ -1,4 +1,3 @@
-[05:40:03] 🛡 [05:40:03] защита от массового карантина: XNVDAUSDT возвращён в скан
 [05:41:06] 🛡 [05:41:06] защита от массового карантина: XNVDAUSDT возвращён в скан
 [05:42:08] 🛡 [05:42:08] защита от массового карантина: XNVDAUSDT возвращён в скан
 [05:42:09] live: bank=997.12 юниверс=12 монет
@@ -149,3 +148,4 @@
 [07:55:58] universe=BTCUSDT,ETHUSDT,SOLUSDT,ZECUSDT,HYPEUSDT,TRUMPUSDT,XRPUSDT,PEPEUSDT,NEARUSDT,DOGEUSDT,WLFIUSDT,XNVDAUSDT risk=2%/trade max=3 pos
 [07:55:58] 🛡 [07:55:58] КАРАНТИН TRUMPUSDT|funding_squeeze (ур.1, 180 мин): 4 убытков подряд по связке
 [07:56:00] live: bank=998.58 юниверс=12 монет
+[08:00:10]   OPEN XNVDAUSDT SHORT [mr_z] @ 153.6700 (z=1.94 obi=-0.24) TP=0.35% SL=0.25% tmo=30m
