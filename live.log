@@ -1,4 +1,3 @@
-[04:45:41]   X CLOSED PEPEUSDT LONG donchian_atr: 0.0000 -> 0.0000 -0.12$ [SL]
 [04:45:41] 🛡 [04:45:41] защита от массового карантина: ZECUSDT возвращён в скан
 [04:45:42]   QUARANTINE TRUMPUSDT|funding_squeeze — сигнал пропущен
 [04:46:44] 🛡 [04:46:44] защита от массового карантина: SOLUSDT возвращён в скан
@@ -149,3 +148,4 @@
 [06:42:40]   AI-core off PEPEUSDT funding_squeeze (серия минусов)
 [06:43:42]   QUARANTINE ZECUSDT|mr_z — сигнал пропущен
 [06:43:42]   OPEN XRPUSDT LONG [mr_z] @ 0.9056 (z=-2.17 obi=0.12) TP=0.35% SL=0.25% tmo=30m
+[06:43:43]   AI-core off PEPEUSDT funding_squeeze (серия минусов)
