@@ -1,4 +1,3 @@
-[05:05:19] 🛡 [05:05:19] защита от массового карантина: SOLUSDT возвращён в скан
 [05:05:20]   AI-core off SOLUSDT mr_z (серия минусов)
 [05:05:20]   QUARANTINE PEPEUSDT|mr_z — сигнал пропущен
 [05:05:21]   AI-core off TRUMPUSDT mr_z (серия минусов)
@@ -149,3 +148,4 @@
 [07:04:32]   QUARANTINE ZECUSDT|mr_z — сигнал пропущен
 [07:04:33]   OPEN PEPEUSDT LONG [funding_squeeze] @ 0.0000 (funding=-0.0384% z=-1.75) TP=0.50% SL=0.35% tmo=240m
 [07:05:36]   QUARANTINE ZECUSDT|mr_z — сигнал пропущен
+[07:06:39]   AI-core off BTCUSDT mr_z (серия минусов)
