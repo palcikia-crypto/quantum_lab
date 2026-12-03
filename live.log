@@ -148,4 +148,4 @@
 [08:34:32]   X CLOSED XSOXLUSDT LONG mr_z: 43.7700 -> 43.6100 -0.07$ [SL]
 [08:34:32] 🛡 [08:34:32] КАРАНТИН XSOXLUSDT (ур.1, 90 мин): 3 убытков подряд
 [08:35:37]   OPEN ETHUSDT LONG [mr_z] @ 1570.8900 (z=-2.10 obi=0.28) TP=0.35% SL=0.25% tmo=30m
-[08:35:39]   OPEN PEPEUSDT LONG [funding_squeeze] @ 0.0000 (funding=-0.0343% z=-1.36) TP=0.50% SL=0.35% tmo=240m
+[08:35:39] live: bank=998.86 юниверс=12 монет
