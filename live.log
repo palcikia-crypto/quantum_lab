@@ -1,4 +1,3 @@
-[04:27:19] 🛡 [04:27:19] защита от массового карантина: HYPEUSDT возвращён в скан
 [04:28:20] 🛡 [04:28:20] защита от массового карантина: GRAMUSDT возвращён в скан
 [04:29:20] 🛡 [04:29:20] защита от массового карантина: XNVDAUSDT возвращён в скан
 [04:30:21]   V CLOSED TRUMPUSDT LONG donchian_atr: 0.7852 -> 0.7924 +0.18$ [TP]
@@ -149,3 +148,4 @@
 [06:15:31]   AI-core off TRUMPUSDT mr_z (серия минусов)
 [06:16:34]   OPEN DOGEUSDT LONG [mr_z] @ 0.0556 (z=-2.00 obi=0.24) TP=0.35% SL=0.25% tmo=30m
 [06:16:35]   AI-core off PEPEUSDT funding_squeeze (серия минусов)
+[06:16:35]   QUARANTINE TRUMPUSDT|funding_squeeze — сигнал пропущен
