@@ -1,4 +1,3 @@
-🟢 Сборщик: [18:41:37]   ✅ STRKUSDT: OBI=0.180 bid=0.0394 ask=0.03943
 [18:41:43] перенесено 200 сделок из web_dashboard — банк непрерывен
 [18:41:43] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
 [18:41:43] universe=BTCUSDT,ETHUSDT,SOLUSDT,ZECUSDT,XRPUSDT,HYPEUSDT,NEARUSDT,DOGEUSDT,RLUSDUSDT,PEPEUSDT,OKBUSDT,STRKUSDT risk=2%/trade max=3 pos
@@ -149,3 +148,4 @@
 [19:59:31] 🛡 [19:59:31] защита от массового карантина: OKBUSDT возвращён в скан
 [19:59:31]   PAUSE: дневной лимит убытка (-1.57$ за день) — новые сделки не открываются
 [20:00:32] 🛡 [20:00:32] защита от массового карантина: OKBUSDT возвращён в скан
+[20:00:32]   PAUSE: дневной лимит убытка (-1.57$ за день) — новые сделки не открываются
