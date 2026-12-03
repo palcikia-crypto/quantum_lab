@@ -1,4 +1,3 @@
-[05:04:18]   OPEN ETHUSDT SHORT [donchian_atr] @ 1642.8000 (break<1645.980000 ATR x1.33 obi=-0.38) TP=0.80% SL=0.40% tmo=120m
 [05:05:19]   V CLOSED BTCUSDT SHORT donchian_atr: 59039.9000 -> 58547.6000 +0.17$ [TP]
 [05:05:19] 🛡 [05:05:19] защита от массового карантина: SOLUSDT возвращён в скан
 [05:05:20]   AI-core off SOLUSDT mr_z (серия минусов)
@@ -149,3 +148,4 @@
 [07:00:15]   AI-core off HYPEUSDT mr_z (серия минусов)
 [07:00:17] live: bank=998.98 юниверс=12 монет
 [07:04:32]   QUARANTINE ZECUSDT|mr_z — сигнал пропущен
+[07:04:33]   OPEN PEPEUSDT LONG [funding_squeeze] @ 0.0000 (funding=-0.0384% z=-1.75) TP=0.50% SL=0.35% tmo=240m
