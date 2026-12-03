@@ -1,4 +1,3 @@
-[09:39:21]   X CLOSED ETHUSDT LONG mr_z: 1551.5500 -> 1546.0100 -0.07$ [SL]
 [09:39:21]   AI-core off BTCUSDT mr_z (серия минусов)
 [09:40:23]   V CLOSED DOGEUSDT SHORT donchian_atr: 0.0549 -> 0.0541 +0.3$ [TP]
 [09:40:23]   X CLOSED TRUMPUSDT LONG mr_z: 0.7646 -> 0.7558 -0.23$ [SL]
@@ -149,3 +148,4 @@
 [11:36:54]   QUARANTINE PEPEUSDT|mr_z — сигнал пропущен
 [11:36:54]   QUARANTINE TRUMPUSDT|funding_squeeze — сигнал пропущен
 [11:37:55] 🛡 [11:37:55] защита от массового карантина: TRUMPUSDT возвращён в скан
+[11:37:57]   QUARANTINE PEPEUSDT|mr_z — сигнал пропущен
