@@ -82,3 +82,4 @@
 🟢 Сборщик: [06:23:17]   ✅ PEPEUSDT: OBI=-0.336 bid=3.2692e-06 ask=3.2702e-06
 [06:23:24] перенесено 199 сделок из web_dashboard — банк непрерывен
 [06:23:24] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
+[06:23:24] universe=BTCUSDT,ETHUSDT,SOLUSDT,ZECUSDT,XRPUSDT,HYPEUSDT,NEARUSDT,STRKUSDT,DOGEUSDT,OKBUSDT,RLUSDUSDT,PEPEUSDT risk=2%/trade max=3 pos
