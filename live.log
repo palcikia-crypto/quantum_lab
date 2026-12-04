@@ -1,4 +1,3 @@
-[13:40:07] перенесено 200 сделок из web_dashboard — банк непрерывен
 [13:40:07] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
 [13:40:07] universe=BTCUSDT,ETHUSDT,SOLUSDT,ZECUSDT,XRPUSDT,HYPEUSDT,NEARUSDT,STRKUSDT,DOGEUSDT,RLUSDUSDT,OKBUSDT,PEPEUSDT risk=2%/trade max=3 pos
 [13:40:07] 🛡 [13:40:07] защита от массового карантина: DOGEUSDT возвращён в скан
@@ -149,3 +148,4 @@
 [15:15:51]   AI-core off BTCUSDT mr_z (серия минусов)
 [15:16:54] 🛡 [15:16:54] защита от массового карантина: XRPUSDT возвращён в скан
 [15:17:56] 🛡 [15:17:56] защита от массового карантина: XRPUSDT возвращён в скан
+[15:19:00] 🛡 [15:19:00] защита от массового карантина: XRPUSDT возвращён в скан
