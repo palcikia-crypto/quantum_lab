@@ -1,4 +1,3 @@
-[23:12:54]   PAUSE: дневной лимит убытка (-1.57$ за день) — новые сделки не открываются
 [23:13:54] 🛡 [23:13:54] защита от массового карантина: OKBUSDT возвращён в скан
 [23:13:54]   PAUSE: дневной лимит убытка (-1.57$ за день) — новые сделки не открываются
 [23:14:56] 🛡 [23:14:56] защита от массового карантина: OKBUSDT возвращён в скан
@@ -149,3 +148,4 @@
 [00:32:36] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
 [00:32:36] universe=BTCUSDT,ETHUSDT,SOLUSDT,ZECUSDT,XRPUSDT,HYPEUSDT,NEARUSDT,STRKUSDT,DOGEUSDT,PEPEUSDT,RLUSDUSDT,OKBUSDT risk=2%/trade max=3 pos
 [00:32:36] 🛡 [00:32:36] защита от массового карантина: ETHUSDT возвращён в скан
+[00:32:38] live: bank=997.94 юниверс=12 монет
