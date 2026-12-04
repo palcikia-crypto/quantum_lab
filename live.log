@@ -1,4 +1,3 @@
-[08:35:06]   AI-core off BTCUSDT mr_z (серия минусов)
 [08:35:07]   QUARANTINE DOGEUSDT|mr_z — сигнал пропущен
 [08:36:10] 🛡 [08:36:10] защита от массового карантина: OKBUSDT возвращён в скан
 [08:37:12] 🛡 [08:37:12] защита от массового карантина: OKBUSDT возвращён в скан
@@ -149,3 +148,4 @@
 [10:34:35]   candles XRPUSDT 1m: The read operation timed out
 [10:34:45]   candles XRPUSDT 5m: The read operation timed out
 [10:35:00]   candles HYPEUSDT 5m: The read operation timed out
+[10:35:11]   candles RLUSDUSDT 1m: The read operation timed out
