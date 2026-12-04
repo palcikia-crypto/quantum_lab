@@ -1,4 +1,3 @@
-[18:53:48] 🛡 [18:53:48] защита от массового карантина: XRPUSDT возвращён в скан
 [18:53:50]   QUARANTINE XRPUSDT|mr_z — сигнал пропущен
 [18:53:50]   QUARANTINE DOGEUSDT|mr_z — сигнал пропущен
 [18:53:51]   AI-core off UNIUSDT mr_z (серия минусов)
@@ -149,3 +148,4 @@
 [20:43:01] live: bank=999.07 юниверс=12 монет
 [20:53:28] live: bank=999.07 юниверс=12 монет
 [20:57:38]   OPEN XRPUSDT SHORT [mr_z] @ 0.7776 (z=2.15 obi=-0.14) TP=0.35% SL=0.25% tmo=30m
+[20:57:39]   OPEN XNVDAUSDT SHORT [mr_z] @ 139.2100 (z=2.52 obi=-0.16) TP=0.35% SL=0.25% tmo=30m
