@@ -1,4 +1,3 @@
-[09:04:41] live: bank=999.54 юниверс=12 монет
 [09:06:46]   AI-core off UNIUSDT mr_z (серия минусов)
 [09:06:46]   OPEN BNBUSDT LONG [mr_z] @ 444.0900 (z=-1.96 obi=0.16) TP=0.35% SL=0.25% tmo=30m
 [09:07:49]   AI-core off UNIUSDT mr_z (серия минусов)
@@ -149,3 +148,4 @@
 [12:55:42]   AI-core off UNIUSDT mr_z (серия минусов)
 [12:57:46]   ML veto UNIUSDT SHORT donchian_atr
 [13:05:03] live: bank=1000.42 юниверс=12 монет
+[13:07:06]   X CLOSED OKBUSDT SHORT donchian_atr: 67.2900 -> 67.9200 -0.19$ [SL]
