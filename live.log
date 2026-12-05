@@ -1,4 +1,3 @@
-[23:09:56]   OPEN HYPEUSDT LONG [mr_z] @ 57.9580 (z=-2.43 obi=0.23) TP=0.35% SL=0.25% tmo=30m
 [23:09:56]   QUARANTINE DOGEUSDT|mr_z — сигнал пропущен
 [23:09:57]   QUARANTINE OKBUSDT|mr_z — сигнал пропущен
 [23:10:59]   V CLOSED HYPEUSDT LONG mr_z: 57.9580 -> 59.9360 +0.68$ [TP]
@@ -149,3 +148,4 @@
 [01:09:03] 🛡 [01:09:03] защита от массового карантина: XRPUSDT возвращён в скан
 [01:09:04]   QUARANTINE OKBUSDT|mr_z — сигнал пропущен
 [01:10:04] 🛡 [01:10:04] защита от массового карантина: SOLUSDT возвращён в скан
+[01:10:05]   QUARANTINE OKBUSDT|mr_z — сигнал пропущен
