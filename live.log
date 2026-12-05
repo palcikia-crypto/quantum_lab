@@ -1,4 +1,3 @@
-[06:45:55] live: bank=999.53 юниверс=12 монет
 [06:46:55]   V CLOSED BNBUSDT LONG mr_z: 438.7000 -> 440.8400 +0.1$ [TP]
 [06:46:55] 🛡 [06:46:55] защита от массового карантина: XNVDAUSDT возвращён в скан
 [06:46:58]   OPEN OKBUSDT SHORT [funding_squeeze] @ 74.0200 (funding=0.1046% z=3.26) TP=0.50% SL=0.35% tmo=240m
@@ -149,3 +148,4 @@
 [10:29:17]   AI-core off BTCUSDT mr_z (серия минусов)
 [10:29:18]   OPEN HYPEUSDT LONG [mr_z] @ 57.3320 (z=-2.11 obi=0.32) TP=0.35% SL=0.25% tmo=30m
 [10:29:18]   QUARANTINE OKBUSDT|mr_z — сигнал пропущен
+[10:30:20]   X CLOSED HYPEUSDT LONG mr_z: 57.3320 -> 56.7130 -0.22$ [SL]
