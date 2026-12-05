@@ -1,4 +1,3 @@
-[09:19:15]   AI-core off UNIUSDT mr_z (серия минусов)
 [09:19:15]   OPEN OKBUSDT SHORT [donchian_atr] @ 71.9800 (break<72.210000 ATR x1.59 obi=-0.19) TP=0.80% SL=0.40% tmo=120m
 [09:20:17] 🛡 [09:20:17] защита от массового карантина: OKBUSDT возвращён в скан
 [09:21:18]   V CLOSED OKBUSDT SHORT donchian_atr: 71.9800 -> 71.3500 +0.17$ [TP]
@@ -149,3 +148,4 @@
 [13:21:01] 🛡 [13:21:01] КАРАНТИН GRAMUSDT|mr_z (ур.1, 180 мин): 4 убытков подряд по связке
 [13:21:05] live: bank=1000.58 юниверс=12 монет
 [13:25:20]   OPEN XRPUSDT SHORT [mr_z] @ 0.7142 (z=2.08 obi=-0.20) TP=0.35% SL=0.25% tmo=30m
+[13:25:20]   OPEN HYPEUSDT SHORT [mr_z] @ 56.3710 (z=1.96 obi=-0.25) TP=0.35% SL=0.25% tmo=30m
