@@ -1,4 +1,3 @@
-[13:41:15]   V CLOSED BNBUSDT SHORT mr_z: 416.1400 -> 414.2700 +0.09$ [TP]
 [13:42:22] live: bank=1000.46 юниверс=12 монет
 [13:44:27]   AI-core off BTCUSDT mr_z (серия минусов)
 [13:46:35]   OPEN ETHUSDT SHORT [mr_z] @ 1305.1300 (z=2.53 obi=-0.97) TP=0.35% SL=0.25% tmo=30m
@@ -149,3 +148,4 @@
 [17:42:48]   OPEN ETHUSDT SHORT [mr_z] @ 1367.1100 (z=2.04 obi=-0.11) TP=0.35% SL=0.25% tmo=30m
 [17:42:49]   OPEN HYPEUSDT LONG [donchian_atr] @ 59.7180 (break>59.622000 ATR x1.61 obi=0.25) TP=0.80% SL=0.40% tmo=120m
 [17:43:50]   X CLOSED ETHUSDT SHORT mr_z: 1367.1100 -> 1372.3900 -0.08$ [SL]
+[17:43:50] 🛡 [17:43:50] защита от массового карантина: HYPEUSDT возвращён в скан
