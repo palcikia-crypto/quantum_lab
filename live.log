@@ -1,4 +1,3 @@
-[12:54:39] live: bank=1000.42 юниверс=12 монет
 [12:55:42]   AI-core off UNIUSDT mr_z (серия минусов)
 [12:57:46]   ML veto UNIUSDT SHORT donchian_atr
 [13:05:03] live: bank=1000.42 юниверс=12 монет
@@ -149,3 +148,4 @@
 [17:23:56]   AI-core off OKBUSDT mr_z (серия минусов)
 [17:24:58]   V CLOSED DOGEUSDT LONG donchian_atr: 0.0444 -> 0.0449 +0.24$ [TP]
 [17:24:58]   X CLOSED BNBUSDT SHORT mr_z: 429.6100 -> 432.4400 -0.13$ [SL]
+[17:24:58] 🛡 [17:24:58] защита от массового карантина: HYPEUSDT возвращён в скан
