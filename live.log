@@ -1,4 +1,3 @@
-[19:11:50] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
 [19:11:50] universe=BTCUSDT,ETHUSDT,SOLUSDT,XRPUSDT,ZECUSDT,DOGEUSDT,HYPEUSDT,NEARUSDT,BNBUSDT,OKBUSDT,UNIUSDT,RLUSDUSDT risk=2%/trade max=3 pos
 [19:11:50] 🛡 [19:11:50] защита от массового карантина: BNBUSDT возвращён в скан
 [19:11:53] live: bank=999.02 юниверс=12 монет
@@ -149,3 +148,4 @@
 [21:04:18] 🛡 [21:04:18] защита от массового карантина: BNBUSDT возвращён в скан
 [21:05:21] 🛡 [21:05:21] защита от массового карантина: BNBUSDT возвращён в скан
 [21:06:22] 🛡 [21:06:22] защита от массового карантина: BNBUSDT возвращён в скан
+[21:07:25] 🛡 [21:07:25] защита от массового карантина: BNBUSDT возвращён в скан
