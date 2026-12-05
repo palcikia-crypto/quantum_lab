@@ -1,4 +1,3 @@
-🟢 Сборщик: [02:33:32]   ✅ OKBUSDT: OBI=0.012 bid=72.36 ask=72.38
 [02:33:38] перенесено 200 сделок из web_dashboard — банк непрерывен
 [02:33:38] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
 [02:33:38] universe=BTCUSDT,ETHUSDT,SOLUSDT,ZECUSDT,XRPUSDT,HYPEUSDT,DOGEUSDT,NEARUSDT,STRKUSDT,UNIUSDT,XNVDAUSDT,OKBUSDT risk=2%/trade max=3 pos
@@ -149,3 +148,4 @@
 [04:21:54] 🛡 [04:21:54] защита от массового карантина: XNVDAUSDT возвращён в скан
 [04:22:58] 🛡 [04:22:58] защита от массового карантина: XNVDAUSDT возвращён в скан
 [04:24:01] 🛡 [04:24:01] защита от массового карантина: XNVDAUSDT возвращён в скан
+[04:25:05] 🛡 [04:25:05] защита от массового карантина: XNVDAUSDT возвращён в скан
