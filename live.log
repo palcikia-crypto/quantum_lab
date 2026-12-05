@@ -1,4 +1,3 @@
-[11:32:54]   AI-core off UNIUSDT mr_z (серия минусов)
 [11:32:54]   QUARANTINE OKBUSDT|mr_z — сигнал пропущен
 [11:33:55]   AI-core off BTCUSDT mr_z (серия минусов)
 [11:33:57]   OPEN BNBUSDT SHORT [mr_z] @ 437.4900 (z=2.04 obi=-0.42) TP=0.35% SL=0.25% tmo=30m
@@ -149,3 +148,4 @@
 [15:56:17]   AI-core off BTCUSDT mr_z (серия минусов)
 [15:56:18]   OPEN BNBUSDT LONG [mr_z] @ 412.3400 (z=-1.99 obi=0.20) TP=0.35% SL=0.25% tmo=30m
 [16:00:30] live: bank=999.90 юниверс=12 монет
+[16:01:31]   V CLOSED BNBUSDT LONG mr_z: 412.3400 -> 414.1400 +0.09$ [TP]
