@@ -1,1 +1,1 @@
-{"updated_at": 1796476863, "stage": "rebalance", "stage_txt": "Автобалансировка связок", "pct": 5, "errors": [], "universe_n": 16}
+{"updated_at": 1796476889, "stage": "ml_train", "stage_txt": "ML: качаю историю ETHUSDT (2/6)", "pct": 21, "errors": []}
