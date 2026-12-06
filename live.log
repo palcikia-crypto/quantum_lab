@@ -1,4 +1,3 @@
-[14:00:23]   X CLOSED STRKUSDT SHORT mr_z: 0.0707 -> 0.0710 -0.09$ [SL]
 [14:00:23] 🛡 [14:00:23] защита от массового карантина: OKBUSDT возвращён в скан
 [14:01:26] 🛡 [14:01:26] защита от массового карантина: OKBUSDT возвращён в скан
 [14:01:27]   OPEN PEPEUSDT LONG [funding_squeeze] @ 0.0000 (funding=-0.1199% z=-1.55) TP=0.50% SL=0.35% tmo=240m
@@ -149,3 +148,4 @@
 [18:20:35]   AI-core off BTCUSDT mr_z (серия минусов)
 [18:22:45]   OPEN PEPEUSDT LONG [funding_squeeze] @ 0.0000 (funding=-0.0674% z=-1.28) TP=0.50% SL=0.35% tmo=240m
 [18:23:49] live: bank=1000.77 юниверс=12 монет
+[18:24:50]   AI-core off BTCUSDT mr_z (серия минусов)
