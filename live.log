@@ -1,4 +1,3 @@
-[13:36:17] 🛡 [13:36:17] защита от массового карантина: OKBUSDT возвращён в скан
 [13:37:20] 🛡 [13:37:20] защита от массового карантина: OKBUSDT возвращён в скан
 [13:37:20]   AI-core off BTCUSDT mr_z (серия минусов)
 [13:37:21]   OPEN ETHUSDT LONG [mr_z] @ 1416.1800 (z=-2.77 obi=0.14) TP=0.35% SL=0.25% tmo=30m
@@ -149,3 +148,4 @@
 [16:30:22]   X CLOSED ETHUSDT LONG donchian_atr: 1462.2300 -> 1454.1400 -0.11$ [SL]
 [16:31:27]   OPEN STRKUSDT LONG [mr_z] @ 0.0668 (z=-2.18 obi=0.12) TP=0.35% SL=0.25% tmo=30m
 [16:32:30]   X CLOSED STRKUSDT LONG mr_z: 0.0668 -> 0.0664 -0.12$ [SL]
+[16:32:32]   OPEN OKBUSDT SHORT [funding_squeeze] @ 74.8200 (funding=0.0303% z=1.82) TP=0.50% SL=0.35% tmo=240m
