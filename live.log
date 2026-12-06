@@ -1,4 +1,3 @@
-[08:15:38] 🛡 [08:15:38] защита от массового карантина: HYPEUSDT возвращён в скан
 [08:15:39]   AI-core off PEPEUSDT funding_squeeze (серия минусов)
 [08:16:39]   V CLOSED STRKUSDT LONG funding_squeeze: 0.0640 -> 0.0646 +0.17$ [TP]
 [08:16:39] 🛡 [08:16:39] защита от массового карантина: HYPEUSDT возвращён в скан
@@ -149,3 +148,4 @@
 [09:54:32]   QUARANTINE ETHUSDT|mr_z — сигнал пропущен
 [09:54:32]   OPEN HYPEUSDT SHORT [mr_z] @ 61.4780 (z=2.53 obi=-0.72) TP=0.35% SL=0.25% tmo=30m
 [09:54:33]   OPEN DOGEUSDT LONG [donchian_atr] @ 0.0465 (break>0.046410 ATR x1.32 obi=0.32) TP=0.80% SL=0.40% tmo=120m
+[09:54:33]   OPEN OKBUSDT LONG [donchian_atr] @ 72.9900 (break>72.550000 ATR x1.36 obi=0.27) TP=0.80% SL=0.40% tmo=120m
