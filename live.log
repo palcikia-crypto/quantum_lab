@@ -1,4 +1,3 @@
-[23:31:42] live: bank=1000.51 юниверс=12 монет
 [23:33:49]   QUARANTINE OKBUSDT|mr_z — сигнал пропущен
 [23:42:15] live: bank=1000.51 юниверс=12 монет
 [23:47:31]   AI-core off BTCUSDT mr_z (серия минусов)
@@ -149,3 +148,4 @@
 [02:47:38]   OPEN STRKUSDT LONG [mr_z] @ 0.0531 (z=-2.21 obi=0.25) TP=0.35% SL=0.25% tmo=30m
 [02:48:41]   V CLOSED HYPEUSDT LONG mr_z: 61.9160 -> 62.1990 +0.09$ [TP]
 [02:48:41]   V CLOSED STRKUSDT LONG mr_z: 0.0531 -> 0.0534 +0.13$ [TP]
+[02:48:42]   AI-core off BTCUSDT mr_z (серия минусов)
