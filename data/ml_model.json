@@ -1,1 +1,1 @@
-{"updated_at": 1796588706, "samples": 29014, "train_acc": 0.5426, "val_acc": 0.5468, "weights": [-0.0476, -0.0017, -0.0378, 0.002, 0.0468, 0.0087], "bias": -0.2461, "features": ["z20", "ret5", "ret15", "ret60", "range60", "pos60"], "horizon": "5m", "min_move": 0.08}
+{"updated_at": 1796609771, "samples": 29484, "train_acc": 0.5401, "val_acc": 0.5442, "weights": [-0.0736, 0.0126, -0.0286, 0.0014, 0.0436, 0.0238], "bias": -0.236, "features": ["z20", "ret5", "ret15", "ret60", "range60", "pos60"], "horizon": "5m", "min_move": 0.08}
