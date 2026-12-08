@@ -1,4 +1,3 @@
-[23:36:37]   QUARANTINE PEPEUSDT|mr_z — сигнал пропущен
 [23:37:38]   X CLOSED XNVDAUSDT LONG mr_z: 130.8600 -> 130.5100 -0.05$ [SL]
 [23:37:38] 🛡 [23:37:38] защита от массового карантина: PEPEUSDT возвращён в скан
 [23:37:40]   QUARANTINE PEPEUSDT|mr_z — сигнал пропущен
@@ -149,3 +148,4 @@
 [01:52:08] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
 [01:52:08] universe=BTCUSDT,ETHUSDT,SOLUSDT,RLUSDUSDT,ZECUSDT,XRPUSDT,STRKUSDT,HYPEUSDT,NEARUSDT,DOGEUSDT,PEPEUSDT,XNVDAUSDT risk=2%/trade max=3 pos
 [01:52:08] 🛡 [01:52:08] КАРАНТИН STRKUSDT|mr_z (ур.1, 180 мин): 4 убытков подряд по связке
+[01:52:11] live: bank=1000.70 юниверс=12 монет
