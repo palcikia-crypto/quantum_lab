@@ -1,4 +1,3 @@
-[13:14:24] 🛡 [13:14:24] защита от массового карантина: HYPEUSDT возвращён в скан
 [13:14:26]   QUARANTINE DOGEUSDT|mr_z — сигнал пропущен
 [13:15:28] 🛡 [13:15:28] защита от массового карантина: HYPEUSDT возвращён в скан
 [13:15:30]   QUARANTINE DOGEUSDT|mr_z — сигнал пропущен
@@ -149,3 +148,4 @@
 [16:12:04] live: bank=1002.66 юниверс=12 монет
 [16:13:05]   OPEN ZETAUSDT SHORT [funding_squeeze] @ 0.1310 (funding=0.3228% z=1.48) TP=0.50% SL=0.35% tmo=240m
 [16:14:08]   V CLOSED ZETAUSDT SHORT funding_squeeze: 0.1310 -> 0.1289 +0.33$ [TP]
+[16:22:36] live: bank=1002.99 юниверс=12 монет
