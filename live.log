@@ -1,4 +1,3 @@
-[09:33:02] перенесено 200 сделок из web_dashboard — банк непрерывен
 [09:33:02] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
 [09:33:02] universe=BTCUSDT,ETHUSDT,SOLUSDT,ZECUSDT,RLUSDUSDT,ZETAUSDT,STRKUSDT,HYPEUSDT,XRPUSDT,NEARUSDT,PEPEUSDT,DOGEUSDT risk=2%/trade max=3 pos
 [09:33:02] 🛡 [09:33:02] защита от массового карантина: ZETAUSDT возвращён в скан
@@ -149,3 +148,4 @@
 [10:44:10] live: bank=998.59 юниверс=12 монет
 [10:45:11] 🛡 [10:45:11] защита от массового карантина: STRKUSDT возвращён в скан
 [10:45:11]   PAUSE: дневной лимит убытка (-2.45$ за день) — новые сделки не открываются
+[10:46:11] 🛡 [10:46:11] защита от массового карантина: STRKUSDT возвращён в скан
