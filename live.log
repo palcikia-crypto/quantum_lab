@@ -1,4 +1,3 @@
-[03:42:02] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
 [03:42:02] universe=BTCUSDT,ETHUSDT,SOLUSDT,ZECUSDT,RLUSDUSDT,ZETAUSDT,STRKUSDT,HYPEUSDT,XRPUSDT,NEARUSDT,PEPEUSDT,DOGEUSDT risk=2%/trade max=3 pos
 [03:42:02] 🛡 [03:42:02] защита от массового карантина: DOGEUSDT возвращён в скан
 [03:42:05] live: bank=1000.09 юниверс=12 монет
@@ -149,3 +148,4 @@
 [05:03:42]   PAUSE: дневной лимит убытка (-1.52$ за день) — новые сделки не открываются
 [05:04:42] 🛡 [05:04:42] защита от массового карантина: DOGEUSDT возвращён в скан
 [05:04:42]   PAUSE: дневной лимит убытка (-1.52$ за день) — новые сделки не открываются
+[05:04:42] live: bank=999.52 юниверс=12 монет
