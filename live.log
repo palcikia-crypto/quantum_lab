@@ -1,4 +1,3 @@
-[12:59:35] 🛡 [12:59:35] защита от массового карантина: STRNUSDT возвращён в скан
 [12:59:35]   AI-core off STRNUSDT funding_squeeze (серия минусов)
 [13:00:37] 🛡 [13:00:37] защита от массового карантина: STRNUSDT возвращён в скан
 [13:00:38]   AI-core off STRNUSDT funding_squeeze (серия минусов)
@@ -149,3 +148,4 @@
 🟢 Сборщик: [14:18:19]   ✅ PEPEUSDT: OBI=0.760 bid=3.6824e-06 ask=3.6837e-06
 [14:18:27] перенесено 199 сделок из web_dashboard — банк непрерывен
 [14:18:27] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
+[14:18:27] universe=BTCUSDT,ETHUSDT,STRNUSDT,SOLUSDT,ZECUSDT,XRPUSDT,HYPEUSDT,RLUSDUSDT,XNVDAUSDT,NEARUSDT,DOGEUSDT,PEPEUSDT risk=2%/trade max=3 pos
