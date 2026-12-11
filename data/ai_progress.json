@@ -1,1 +1,1 @@
-{"updated_at": 1797001282, "stage": "ml_train", "stage_txt": "ML: обучение на 24680 сэмплах", "pct": 85, "errors": []}
+{"updated_at": 1797001287, "stage": "done", "stage_txt": "Цикл завершён: ML ok, отключено связок: 6", "pct": 100, "errors": []}
