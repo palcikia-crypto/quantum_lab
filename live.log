@@ -1,4 +1,3 @@
-[17:28:53] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
 [17:28:53] universe=BTCUSDT,ETHUSDT,SOLUSDT,ZECUSDT,ZETAUSDT,HYPEUSDT,XRPUSDT,OKBUSDT,LTCUSDT,PONSUSDT,DOGEUSDT,PEPEUSDT risk=2%/trade max=3 pos
 [17:28:53] 🛡 [17:28:53] КАРАНТИН ZECUSDT|mr_z (ур.1, 180 мин): 5 убытков подряд по связке
 [17:28:54]   OPEN LTCUSDT SHORT [mr_z] @ 39.8500 (z=2.12 obi=-0.27) TP=0.35% SL=0.25% tmo=30m
@@ -149,3 +148,4 @@
 [21:25:16] 🛡 [21:25:16] защита от массового карантина: ZETAUSDT возвращён в скан
 [21:25:18]   OPEN LTCUSDT SHORT [mr_z] @ 39.8000 (z=1.96 obi=-0.39) TP=0.35% SL=0.25% tmo=30m
 [21:26:19] 🛡 [21:26:19] защита от массового карантина: ZETAUSDT возвращён в скан
+[21:26:19] live: bank=1000.68 юниверс=12 монет
