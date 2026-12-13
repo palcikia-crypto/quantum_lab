@@ -1,4 +1,3 @@
-[00:59:56] 🛡 [00:59:56] КАРАНТИН ZECUSDT|mr_z (ур.2, 360 мин): 5 убытков подряд по связке
 [01:09:44]   AI-core off HYPEUSDT mr_z (серия минусов)
 [01:09:45] live: bank=999.93 юниверс=12 монет
 [01:10:48]   AI-core off OKBUSDT mr_z (серия минусов)
@@ -149,3 +148,4 @@
 [06:57:48]   OPEN MONUSDT LONG [mr_z] @ 0.0069 (z=-2.13 obi=0.47) TP=0.35% SL=0.25% tmo=30m
 [06:59:49] live: bank=999.66 юниверс=12 монет
 [07:02:53]   T CLOSED ETHUSDT LONG donchian_atr: 1488.2000 -> 1487.3800 -0.01$ [TIMEOUT]
+[07:03:56]   T CLOSED PEPEUSDT SHORT mr_z: 0.0000 -> 0.0000 +0.01$ [TIMEOUT]
