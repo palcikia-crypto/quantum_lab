@@ -1,4 +1,3 @@
-[01:30:48] live: bank=999.93 юниверс=12 монет
 [01:41:17] live: bank=999.93 юниверс=12 монет
 [01:44:24]   OPEN OKBUSDT LONG [funding_squeeze] @ 87.2100 (funding=-0.0369% z=-1.35) TP=0.50% SL=0.35% tmo=240m
 [01:45:25]   T CLOSED BTCUSDT SHORT mr_z: 47786.0000 -> 47833.6000 -0.02$ [TIMEOUT]
@@ -149,3 +148,4 @@
 [07:32:30]   OPEN ETHUSDT SHORT [mr_z] @ 1492.9500 (z=2.00 obi=-0.26) TP=0.35% SL=0.25% tmo=30m
 [07:34:37]   AI-core off BTCUSDT mr_z (серия минусов)
 [07:37:50]   OPEN PEPEUSDT LONG [donchian_atr] @ 0.0000 (break>0.000004 ATR x1.20 obi=0.16) TP=0.80% SL=0.40% tmo=120m
+[07:40:58]   AI-core off OKBUSDT mr_z (серия минусов)
