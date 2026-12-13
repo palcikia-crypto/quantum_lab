@@ -1,1 +1,1 @@
-{"updated_at": 1797154978, "stage": "ml_train", "stage_txt": "ML: качаю историю PONSUSDT (6/6)", "pct": 68, "errors": []}
+{"updated_at": 1797154998, "stage": "ml_train", "stage_txt": "ML: обучение на 23795 сэмплах", "pct": 85, "errors": []}
