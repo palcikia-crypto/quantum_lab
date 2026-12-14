@@ -1,4 +1,3 @@
-[19:25:23] universe=BTCUSDT,ETHUSDT,SOLUSDT,HYPEUSDT,ZECUSDT,XRPUSDT,DOGEUSDT,PIUSDT,OKBUSDT,TRUMPUSDT,PEPEUSDT,STRKUSDT risk=2%/trade max=3 pos
 [19:25:23] 🛡 [19:25:23] защита от массового карантина: TRUMPUSDT возвращён в скан
 [19:25:26] live: bank=999.77 юниверс=12 монет
 [19:26:29] 🛡 [19:26:29] защита от массового карантина: TRUMPUSDT возвращён в скан
@@ -149,3 +148,4 @@
 [21:02:01]   OPEN XRPUSDT LONG [mr_z] @ 0.7560 (z=-3.34 obi=0.11) TP=0.35% SL=0.25% tmo=30m
 [21:03:03] 🛡 [21:03:03] защита от массового карантина: XRPUSDT возвращён в скан
 [21:03:03]   OPEN BTCUSDT LONG [mr_z] @ 46224.5000 (z=-2.45 obi=0.15) TP=0.35% SL=0.25% tmo=30m
+[21:04:05] 🛡 [21:04:05] защита от массового карантина: XRPUSDT возвращён в скан
