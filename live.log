@@ -1,4 +1,3 @@
-🟢 Запускаю сборщик рыночных данных OKX
 🟢 Сборщик: [19:25:16]   ✅ STRKUSDT: OBI=0.254 bid=0.04285 ask=0.04288
 [19:25:23] перенесено 200 сделок из web_dashboard — банк непрерывен
 [19:25:23] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
@@ -149,3 +148,4 @@
 [21:02:00]   X CLOSED DOGEUSDT LONG mr_z: 0.0465 -> 0.0463 -0.09$ [SL]
 [21:02:00] 🛡 [21:02:00] защита от массового карантина: XRPUSDT возвращён в скан
 [21:02:00]   ML veto BTCUSDT SHORT donchian_atr
+[21:02:00]   ML veto SOLUSDT SHORT donchian_atr
