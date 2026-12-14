@@ -1,4 +1,3 @@
-[17:30:19] 🛡 [17:30:19] защита от массового карантина: PIUSDT возвращён в скан
 [17:31:19] 🛡 [17:31:19] защита от массового карантина: PIUSDT возвращён в скан
 [17:32:21] 🛡 [17:32:21] защита от массового карантина: PIUSDT возвращён в скан
 [17:33:21] 🛡 [17:33:21] защита от массового карантина: PIUSDT возвращён в скан
@@ -149,3 +148,4 @@
 🟢 Сборщик: [19:25:16]   ✅ STRKUSDT: OBI=0.254 bid=0.04285 ask=0.04288
 [19:25:23] перенесено 200 сделок из web_dashboard — банк непрерывен
 [19:25:23] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
+[19:25:23] universe=BTCUSDT,ETHUSDT,SOLUSDT,HYPEUSDT,ZECUSDT,XRPUSDT,DOGEUSDT,PIUSDT,OKBUSDT,TRUMPUSDT,PEPEUSDT,STRKUSDT risk=2%/trade max=3 pos
