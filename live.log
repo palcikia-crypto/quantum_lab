@@ -1,4 +1,3 @@
-[14:37:18]   PAUSE: дневной лимит убытка (-1.63$ за день) — новые сделки не открываются
 [14:38:18] 🛡 [14:38:18] защита от массового карантина: SOLUSDT возвращён в скан
 [14:38:18]   PAUSE: дневной лимит убытка (-1.63$ за день) — новые сделки не открываются
 [14:39:20] 🛡 [14:39:20] защита от массового карантина: SOLUSDT возвращён в скан
@@ -149,3 +148,4 @@
 [15:50:54] перенесено 200 сделок из web_dashboard — банк непрерывен
 [15:50:54] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
 [15:50:54] universe=BTCUSDT,ETHUSDT,SOLUSDT,ZECUSDT,XRPUSDT,HYPEUSDT,NEARUSDT,STRKUSDT,DOGEUSDT,LTCUSDT,TRUMPUSDT,OKBUSDT risk=2%/trade max=3 pos
+[15:50:54] 🛡 [15:50:54] защита от массового карантина: LTCUSDT возвращён в скан
