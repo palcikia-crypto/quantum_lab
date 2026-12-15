@@ -1,4 +1,3 @@
-[05:23:06] 🛡 [05:23:06] защита от массового карантина: STRKUSDT возвращён в скан
 [05:24:09] 🛡 [05:24:09] защита от массового карантина: STRKUSDT возвращён в скан
 [05:24:10]   OPEN BTCUSDT LONG [mr_z] @ 44640.0000 (z=-2.36 obi=0.31) TP=0.35% SL=0.25% tmo=30m
 [05:25:11]   X CLOSED ETHUSDT LONG mr_z: 1379.7700 -> 1375.6400 -0.06$ [SL]
@@ -149,3 +148,4 @@
 🟢 Сборщик: [07:06:49]   ✅ PEPEUSDT: OBI=0.008 bid=3.4055e-06 ask=3.4063e-06
 [07:06:56] перенесено 198 сделок из web_dashboard — банк непрерывен
 [07:06:56] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
+[07:06:56] universe=BTCUSDT,ETHUSDT,SOLUSDT,ZECUSDT,HYPEUSDT,XRPUSDT,NEARUSDT,DOGEUSDT,STRKUSDT,TRUMPUSDT,OKBUSDT,PEPEUSDT risk=2%/trade max=3 pos
