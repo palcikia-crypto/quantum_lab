@@ -1,4 +1,3 @@
-[05:54:38]   QUARANTINE STRKUSDT|funding_squeeze — сигнал пропущен
 [05:55:39] 🛡 [05:55:39] защита от массового карантина: SOLUSDT возвращён в скан
 [05:55:40]   AI-core off HYPEUSDT mr_z (серия минусов)
 [05:55:41]   QUARANTINE STRKUSDT|funding_squeeze — сигнал пропущен
@@ -149,3 +148,4 @@
 [07:30:23]   OPEN TRUMPUSDT LONG [funding_squeeze] @ 0.7231 (funding=-0.0332% z=-1.79) TP=0.50% SL=0.35% tmo=240m
 [07:31:25] 🛡 [07:31:25] защита от массового карантина: STRKUSDT возвращён в скан
 [07:32:25] 🛡 [07:32:25] защита от массового карантина: STRKUSDT возвращён в скан
+[07:33:26]   X CLOSED LTCUSDT LONG mr_z: 39.0300 -> 38.9300 -0.05$ [SL]
