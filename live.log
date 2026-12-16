@@ -1,4 +1,3 @@
-[11:17:20] live: bank=999.19 юниверс=12 монет
 [11:22:30]   X CLOSED ETHUSDT SHORT mr_z: 1371.3600 -> 1375.0500 -0.05$ [SL]
 [11:27:45] live: bank=999.14 юниверс=12 монет
 [11:38:13] live: bank=999.14 юниверс=12 монет
@@ -149,3 +148,4 @@
 [18:39:08]   AI-core off HYPEUSDT mr_z (серия минусов)
 [18:40:10]   AI-core off HYPEUSDT mr_z (серия минусов)
 [18:44:22]   AI-core off BTCUSDT mr_z (серия минусов)
+[18:46:28]   V CLOSED LTCUSDT LONG mr_z: 40.2800 -> 40.4300 +0.07$ [TP]
