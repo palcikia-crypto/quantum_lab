@@ -1,1 +1,1 @@
-{"updated_at": 1797400515, "stage": "ml_train", "stage_txt": "ML: качаю историю XRPUSDT (6/6)", "pct": 68, "errors": []}
+{"updated_at": 1797400537, "stage": "ml_train", "stage_txt": "ML: обучение на 20957 сэмплах", "pct": 85, "errors": []}
