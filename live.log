@@ -1,4 +1,3 @@
-[06:56:01] live: bank=998.95 юниверс=12 монет
 [06:58:05]   QUARANTINE XRPUSDT|mr_z — сигнал пропущен
 [06:59:09]   QUARANTINE XRPUSDT|mr_z — сигнал пропущен
 [07:02:18]   AI-core off BTCUSDT mr_z (серия минусов)
@@ -149,3 +148,4 @@
 [14:23:56]   AI-core off DOGEUSDT mr_z (серия минусов)
 [14:24:59]   AI-core off DOGEUSDT mr_z (серия минусов)
 [14:30:18]   ML veto XNVDAUSDT LONG donchian_atr
+[14:33:28]   ML veto XNVDAUSDT LONG donchian_atr
