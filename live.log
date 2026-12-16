@@ -1,4 +1,3 @@
-[21:00:35] 🛡 [21:00:35] защита от массового карантина: XNVDAUSDT возвращён в скан
 [21:00:36]   AI-core off HYPEUSDT mr_z (серия минусов)
 [21:01:38] 🛡 [21:01:38] защита от массового карантина: XNVDAUSDT возвращён в скан
 [21:01:39]   AI-core off HYPEUSDT mr_z (серия минусов)
@@ -149,3 +148,4 @@
 🟢 Сборщик: [22:53:31]   ✅ LTCUSDT: OBI=0.378 bid=39.89 ask=39.9
 [22:53:38] перенесено 200 сделок из web_dashboard — банк непрерывен
 [22:53:38] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
+[22:53:38] universe=BTCUSDT,ETHUSDT,SOLUSDT,HYPEUSDT,XRPUSDT,ZECUSDT,PEPEUSDT,DOGEUSDT,XNVDAUSDT,XMSTRUSDT,NEARUSDT,LTCUSDT risk=2%/trade max=3 pos
