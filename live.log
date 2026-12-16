@@ -1,4 +1,3 @@
-[00:30:22] 🛡 [00:30:22] КАРАНТИН ETHUSDT|donchian_atr (ур.1, 180 мин): 4 убытков подряд по связке
 [00:30:22]   AI-core off BTCUSDT mr_z (серия минусов)
 [00:36:38] live: bank=999.36 юниверс=12 монет
 [00:41:49] 🛡 [00:41:49] КАРАНТИН STRKUSDT|funding_squeeze (ур.2, 360 мин): 4 убытков подряд по связке
@@ -149,3 +148,4 @@
 [07:59:46]   ML veto HYPEUSDT LONG donchian_atr
 [08:00:48]   AI-core off XNVDAUSDT mr_z (серия минусов)
 [08:02:53]   ML veto HYPEUSDT LONG donchian_atr
+[08:03:57]   ML veto HYPEUSDT LONG donchian_atr
