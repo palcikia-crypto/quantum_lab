@@ -1,4 +1,3 @@
-[23:25:18] live: bank=999.48 юниверс=12 монет
 [23:31:32]   OPEN ETHUSDT SHORT [donchian_atr] @ 1383.4600 (break<1384.520000 ATR x1.62 obi=-0.38) TP=0.80% SL=0.40% tmo=120m
 [23:32:36]   OPEN XRPUSDT SHORT [donchian_atr] @ 0.7434 (break<0.743800 ATR x1.58 obi=-0.17) TP=0.80% SL=0.40% tmo=120m
 [23:35:39] live: bank=999.48 юниверс=12 монет
@@ -149,3 +148,4 @@
 [07:24:15] 🛡 [07:24:15] КАРАНТИН STRKUSDT (ур.2, 180 мин): 8 убытков подряд
 [07:24:16]   OPEN ETHUSDT SHORT [mr_z] @ 1395.9500 (z=2.08 obi=-0.33) TP=0.35% SL=0.25% tmo=30m
 [07:27:26] live: bank=998.90 юниверс=12 монет
+[07:32:36]   V CLOSED ETHUSDT SHORT mr_z: 1395.9500 -> 1389.3900 +0.09$ [TP]
