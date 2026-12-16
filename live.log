@@ -1,4 +1,3 @@
-[09:05:41]   AI-core off BTCUSDT mr_z (серия минусов)
 [09:06:44]   X CLOSED ETHUSDT LONG mr_z: 1379.3600 -> 1375.5700 -0.05$ [SL]
 [09:11:57]   AI-core off HYPEUSDT mr_z (серия минусов)
 [09:11:58] live: bank=999.02 юниверс=12 монет
@@ -149,3 +148,4 @@
 [17:02:52] 🛡 [17:02:52] КАРАНТИН STRKUSDT|funding_squeeze (ур.1, 180 мин): 4 убытков подряд по связке
 [17:02:53]   AI-core off BTCUSDT mr_z (серия минусов)
 [17:02:55] live: bank=999.08 юниверс=12 монет
+[17:05:00]   QUARANTINE XRPUSDT|mr_z — сигнал пропущен
