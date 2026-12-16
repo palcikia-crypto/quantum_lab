@@ -1,4 +1,3 @@
-[02:30:26] live: bank=999.63 юниверс=12 монет
 [02:36:30]   V CLOSED XRPUSDT LONG mr_z: 0.7412 -> 0.7445 +0.09$ [TP]
 [02:36:31]   OPEN ETHUSDT SHORT [mr_z] @ 1391.5000 (z=2.37 obi=-0.14) TP=0.35% SL=0.25% tmo=30m
 [02:37:33]   V CLOSED OKBUSDT LONG funding_squeeze: 79.6600 -> 80.1000 +0.11$ [TP]
@@ -149,3 +148,4 @@
 [09:19:12]   AI-core off BTCUSDT mr_z (серия минусов)
 [09:19:13]   OPEN ETHUSDT LONG [mr_z] @ 1358.4100 (z=-2.62 obi=0.68) TP=0.35% SL=0.25% tmo=30m
 [09:19:13]   AI-core off HYPEUSDT mr_z (серия минусов)
+[09:19:13]   QUARANTINE XRPUSDT|mr_z — сигнал пропущен
