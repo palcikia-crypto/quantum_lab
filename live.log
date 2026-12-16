@@ -1,4 +1,3 @@
-[10:12:34]   AI-core off HYPEUSDT mr_z (серия минусов)
 [10:13:35]   AI-core off BTCUSDT mr_z (серия минусов)
 [10:13:36]   AI-core off HYPEUSDT mr_z (серия минусов)
 [10:14:40] live: bank=999.12 юниверс=12 монет
@@ -149,3 +148,4 @@
 [17:55:59] live: bank=999.01 юниверс=12 монет
 [17:59:09]   OPEN LTCUSDT SHORT [mr_z] @ 40.4100 (z=1.92 obi=-0.28) TP=0.35% SL=0.25% tmo=30m
 [18:06:29]   X CLOSED LTCUSDT SHORT mr_z: 40.4100 -> 40.5300 -0.06$ [SL]
+[18:06:31]   AI-core off DOGEUSDT mr_z (серия минусов)
