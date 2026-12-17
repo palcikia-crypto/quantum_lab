@@ -1,4 +1,3 @@
-[10:22:48] live: bank=999.00 юниверс=12 монет
 [10:31:10]   AI-core off BTCUSDT mr_z (серия минусов)
 [10:31:10]   QUARANTINE ETHUSDT|donchian_atr — сигнал пропущен
 [10:32:12]   AI-core off BTCUSDT mr_z (серия минусов)
@@ -149,3 +148,4 @@
 [13:17:39]   ML veto WLDUSDT LONG donchian_atr
 [13:18:41]   AI-core off DOGEUSDT mr_z (серия минусов)
 [13:18:42]   ML veto WLDUSDT LONG donchian_atr
+[13:19:45]   AI-core off DOGEUSDT mr_z (серия минусов)
