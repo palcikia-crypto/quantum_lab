@@ -1,4 +1,3 @@
-[23:58:45] universe=BTCUSDT,ETHUSDT,SOLUSDT,HYPEUSDT,ZECUSDT,XRPUSDT,PEPEUSDT,DOGEUSDT,XNVDAUSDT,XMSTRUSDT,NEARUSDT,RLUSDUSDT risk=2%/trade max=3 pos
 [23:58:45] 🛡 [23:58:45] КАРАНТИН STRKUSDT|funding_squeeze (ур.1, 180 мин): 4 убытков подряд по связке
 [23:58:48] live: bank=998.70 юниверс=12 монет
 [23:59:51]   OPEN ETHUSDT SHORT [mr_z] @ 1360.6600 (z=2.00 obi=-0.32) TP=0.35% SL=0.25% tmo=30m
@@ -149,3 +148,4 @@
 [07:07:32]   AI-core off DOGEUSDT mr_z (серия минусов)
 [07:10:38] 🛡 [07:10:38] КАРАНТИН STRKUSDT (ур.2, 180 мин): 8 убытков подряд
 [07:14:51] live: bank=999.15 юниверс=12 монет
+[07:17:58]   T CLOSED ETHUSDT SHORT mr_z: 1408.5300 -> 1407.5900 +0.01$ [TIMEOUT]
