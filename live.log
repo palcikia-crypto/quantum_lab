@@ -1,4 +1,3 @@
-[10:34:18]   OPEN DOGEUSDT LONG [donchian_atr] @ 0.0461 (break>0.045910 ATR x1.44 obi=0.12) TP=0.80% SL=0.40% tmo=120m
 [10:36:19]   X CLOSED ETHUSDT SHORT mr_z: 1421.8700 -> 1425.5600 -0.05$ [SL]
 [10:42:32]   X CLOSED DOGEUSDT LONG donchian_atr: 0.0461 -> 0.0459 -0.1$ [SL]
 [10:43:36] live: bank=998.85 юниверс=12 монет
@@ -149,3 +148,4 @@
 [13:23:58]   V CLOSED ETHUSDT SHORT mr_z: 1444.4500 -> 1438.1600 +0.09$ [TP]
 [13:23:59]   AI-core off BTCUSDT mr_z (серия минусов)
 [13:24:01] live: bank=998.92 юниверс=12 монет
+[13:34:37] live: bank=998.92 юниверс=12 монет
