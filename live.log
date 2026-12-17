@@ -1,4 +1,3 @@
-[11:31:31] universe=BTCUSDT,ETHUSDT,SOLUSDT,HYPEUSDT,ZECUSDT,PEPEUSDT,XRPUSDT,XMSTRUSDT,DOGEUSDT,NEARUSDT,XNVDAUSDT,OKBUSDT risk=2%/trade max=3 pos
 [11:31:31] 🛡 [11:31:31] защита от массового карантина: DOGEUSDT возвращён в скан
 [11:31:33] live: bank=998.58 юниверс=12 монет
 [11:32:35] 🛡 [11:32:35] защита от массового карантина: DOGEUSDT возвращён в скан
@@ -149,3 +148,4 @@
 [14:33:42]   V CLOSED XMSTRUSDT SHORT mr_z: 57.1100 -> 56.7500 +0.13$ [TP]
 [14:37:53] live: bank=999.10 юниверс=12 монет
 [14:39:59]   ML veto WLDUSDT LONG donchian_atr
+[14:42:04]   AI-core off HYPEUSDT mr_z (серия минусов)
