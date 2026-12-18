@@ -1,4 +1,3 @@
-[23:39:48]   AI-core off BTCUSDT mr_z (серия минусов)
 [23:39:50]   OPEN DOGEUSDT SHORT [donchian_atr] @ 0.0454 (break<0.045790 ATR x1.78 obi=-0.13) TP=0.80% SL=0.40% tmo=120m
 [23:45:02]   X CLOSED DOGEUSDT SHORT donchian_atr: 0.0454 -> 0.0456 -0.09$ [SL]
 [23:45:04] live: bank=998.85 юниверс=12 монет
@@ -149,3 +148,4 @@
 [02:19:45] 🛡 [02:19:45] защита от массового карантина: XNVDAUSDT возвращён в скан
 [02:20:48]   V CLOSED XSOXLUSDT LONG mr_z: 41.3500 -> 41.5000 +0.07$ [TP]
 [02:20:48] 🛡 [02:20:48] защита от массового карантина: XNVDAUSDT возвращён в скан
+[02:20:48]   QUARANTINE XRPUSDT|mr_z — сигнал пропущен
