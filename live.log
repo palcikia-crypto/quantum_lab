@@ -1,4 +1,3 @@
-[14:44:59]   V CLOSED BTCUSDT LONG donchian_atr: 44520.1000 -> 44978.9000 +0.21$ [TP]
 [14:45:02]   ML veto WLDUSDT LONG donchian_atr
 [14:46:03]   X CLOSED XSOXLUSDT LONG donchian_atr: 43.6200 -> 43.3400 -0.13$ [SL]
 [14:47:10]   ML veto WLDUSDT LONG donchian_atr
@@ -149,3 +148,4 @@
 [17:30:32] live: bank=998.93 юниверс=12 монет
 [17:31:34] 🛡 [17:31:34] защита от массового карантина: WLDUSDT возвращён в скан
 [17:31:37]   AI-core off XSOXLUSDT mr_z (серия минусов)
+[17:32:37] 🛡 [17:32:37] защита от массового карантина: WLDUSDT возвращён в скан
