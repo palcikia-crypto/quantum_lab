@@ -1,4 +1,3 @@
-[21:59:12] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
 [21:59:12] universe=BTCUSDT,ETHUSDT,SOLUSDT,ZECUSDT,XRPUSDT,HYPEUSDT,XNVDAUSDT,DOGEUSDT,PEPEUSDT,WLDUSDT,NEARUSDT,XSOXLUSDT risk=2%/trade max=3 pos
 [21:59:12] 🛡 [21:59:12] КАРАНТИН STRKUSDT|funding_squeeze (ур.1, 180 мин): 4 убытков подряд по связке
 [21:59:16] live: bank=999.24 юниверс=12 монет
@@ -149,3 +148,4 @@
 [01:48:06]   AI-core off HYPEUSDT mr_z (серия минусов)
 [01:49:08] 🛡 [01:49:08] защита от массового карантина: XNVDAUSDT возвращён в скан
 [01:50:11] 🛡 [01:50:11] защита от массового карантина: XNVDAUSDT возвращён в скан
+[01:51:15] 🛡 [01:51:15] защита от массового карантина: XNVDAUSDT возвращён в скан
