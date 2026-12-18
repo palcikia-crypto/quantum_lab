@@ -1,4 +1,3 @@
-[09:30:52] 🛡 [09:30:52] защита от массового карантина: XNVDAUSDT возвращён в скан
 [09:30:53]   ML veto XNVDAUSDT LONG donchian_atr
 [09:31:54] 🛡 [09:31:54] защита от массового карантина: XNVDAUSDT возвращён в скан
 [09:32:58] 🛡 [09:32:58] защита от массового карантина: XNVDAUSDT возвращён в скан
@@ -149,3 +148,4 @@
 [12:32:01] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
 [12:32:01] universe=BTCUSDT,ETHUSDT,SOLUSDT,RLUSDUSDT,ZECUSDT,XRPUSDT,XNVDAUSDT,HYPEUSDT,DOGEUSDT,PEPEUSDT,WLDUSDT,XSOXLUSDT risk=2%/trade max=3 pos
 [12:32:01] 🛡 [12:32:01] КАРАНТИН STRKUSDT (ур.1, 90 мин): 6 убытков подряд
+[12:32:04] live: bank=999.14 юниверс=12 монет
