@@ -1,4 +1,3 @@
-🟢 Запускаю сборщик рыночных данных OKX
 🟢 Сборщик: [04:57:25]   ✅ XMSTRUSDT: OBI=-0.029 bid=61.96 ask=61.98
 [04:57:32] перенесено 198 сделок из web_dashboard — банк непрерывен
 [04:57:32] === QUANTUM LAB v5.1 STARTED: mr_z + donchian_atr + funding_squeeze + smart quarantine ===
@@ -149,3 +148,4 @@
 [11:47:32]   AI-core off DOGEUSDT mr_z (серия минусов)
 [11:47:33]   AI-core off HYPEUSDT mr_z (серия минусов)
 [11:48:37]   AI-core off DOGEUSDT mr_z (серия минусов)
+[11:48:37]   AI-core off HYPEUSDT mr_z (серия минусов)
