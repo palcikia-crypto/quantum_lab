@@ -1,4 +1,3 @@
-[02:13:09]   AI-core off SOLUSDT mr_z (серия минусов)
 [02:14:11] 🛡 [02:14:11] защита от массового карантина: ZECUSDT возвращён в скан
 [02:14:11]   OPEN BTCUSDT SHORT [mr_z] @ 47147.7000 (z=2.03 obi=-0.43) TP=0.35% SL=0.25% tmo=30m
 [02:14:13]   AI-core off XSOXLUSDT mr_z (серия минусов)
@@ -149,3 +148,4 @@
 [04:47:47]   T CLOSED BTCUSDT SHORT mr_z: 47057.8000 -> 46964.6000 +0.04$ [TIMEOUT]
 [04:53:00]   OPEN XRPUSDT LONG [mr_z] @ 0.7911 (z=-2.24 obi=0.19) TP=0.35% SL=0.25% tmo=30m
 🟢 Воркер стартовал: core/okx_bot_v5.py
+🟢 Запускаю сборщик рыночных данных OKX
