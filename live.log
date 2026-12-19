@@ -1,4 +1,3 @@
-[04:53:00]   OPEN XRPUSDT LONG [mr_z] @ 0.7911 (z=-2.24 obi=0.19) TP=0.35% SL=0.25% tmo=30m
 🟢 Воркер стартовал: core/okx_bot_v5.py
 🟢 Запускаю сборщик рыночных данных OKX
 🟢 Сборщик: [04:57:25]   ✅ XMSTRUSDT: OBI=-0.029 bid=61.96 ask=61.98
@@ -149,3 +148,4 @@
 [11:42:15]   AI-core off SOLUSDT mr_z (серия минусов)
 [11:45:25]   AI-core off SOLUSDT mr_z (серия минусов)
 [11:47:32]   AI-core off DOGEUSDT mr_z (серия минусов)
+[11:47:33]   AI-core off HYPEUSDT mr_z (серия минусов)
